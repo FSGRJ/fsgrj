@@ -1,0 +1,7 @@
+* [🏠 Início](/)
+* [🤖 Comandos Chat IA](Comandos-Chat-IA.md)
+* [🌐 Lista de Sites](Lista-de-Sites.md)
+* [⚽ Sites de Esportes](Sites-de-Esportes.md)
+* [💼 Spassu](Spassu.md)
+* [🎓 Escola das Crianças](Escola-das-Crianças.md)
+* [📱 Comparar Celular](Site-Comparar-Celular.md)
