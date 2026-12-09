@@ -10,11 +10,13 @@ Explore as seções disponíveis abaixo para acessar os materiais organizados po
 
 | Seção | Descrição | Acesso |
 | :--- | :--- | :--- |
-| **🤖 Comandos Chat IA** | Prompts otimizados, comandos úteis e boas práticas para ferramentas de Inteligência Artificial. | [Acessar página](https://github.com/FSGRJ/fsgrj/wiki/Comandos-Chat-IA) |
-| **🌐 Lista de Sites** | Curadoria de plataformas, ferramentas online e links úteis para o dia a dia. | [Acessar página](https://github.com/FSGRJ/fsgrj/wiki/Lista-de-Sites) |
-| **⚽ Sites de Esportes** | Portais de notícias, estatísticas e transmissões esportivas recomendadas. | [Acessar página](https://github.com/FSGRJ/fsgrj/wiki/Sites-de-Esportes) |
-| **💼 Spassu** | Documentações, anotações e materiais de referência relacionados à Spassu. | [Acessar página](https://github.com/FSGRJ/fsgrj/wiki/Spassu) |
-| **💼 Escola das Crianças** | Gestão Escola Online. | [Acessar página](https://github.com/FSGRJ/fsgrj/wiki/Escola-das-Crian%C3%A7as) |
+| **🤖 Comandos Chat IA** | Prompts otimizados, comandos úteis e boas práticas para ferramentas de Inteligência Artificial. | [Acessar página](Comandos-Chat-IA.md) |
+| **🌐 Lista de Sites** | Curadoria de plataformas, ferramentas online e links úteis para o dia a dia. | [Acessar página](Lista-de-Sites.md) |
+| **⚽ Sites de Esportes** | Portais de notícias, estatísticas e transmissões esportivas recomendadas. | [Acessar página](Sites-de-Esportes.md) |
+| **💼 Spassu** | Documentações, anotações e materiais de referência relacionados à Spassu. | [Acessar página](Spassu.md) |
+| **🎓 Escola das Crianças** | Gestão Escola Online. | [Acessar página](Escola-das-Criancas.md) |
+| **📱 Comparar Celular** | Ferramentas e sites para comparação de smartphones. | [Acessar página](Site-Comparar-Celular.md) |
+
 ---
 
 ## 🎯 Objetivo deste Espaço
