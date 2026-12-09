@@ -3,5 +3,5 @@
 * [🌐 Lista de Sites](Lista-de-Sites.md)
 * [⚽ Sites de Esportes](Sites-de-Esportes.md)
 * [💼 Spassu](Spassu.md)
-* [🎓 Escola das Crianças](Escola-das-Crianças.md)
+* [🎓 Escola das Crianças](Escola-das-Criancas.md)
 * [📱 Comparar Celular](Site-Comparar-Celular.md)
